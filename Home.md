@@ -2,6 +2,10 @@
 Jaeyoung Choi, Shayahn Mirfendereski, Jubral Holloway, Seth Wobig  
 Georgia Tech ECE4180 Final Project
 
+![F4F9C374-A807-4CF1-9F10-F6515DA787D4_1_105_c](https://github.com/choicebuilds/autonomous-controllable-car/assets/124638796/ef822370-c3fe-4967-b13e-450e7686fb2a)
+![E07E3C89-34E0-46DA-833B-AC1AE5AEFC19_1_105_c](https://github.com/choicebuilds/autonomous-controllable-car/assets/124638796/d6723ef4-562a-4bd0-baf0-96bf2a974712)
+
+
 ## Project Idea
 
 The goal of this project is to create a self-driving car that has the ability to be driven independently when desired. The car will be operated using an mbed LPC1768 microcontroller and come with various features including:
@@ -26,6 +30,7 @@ The goal of this project is to create a self-driving car that has the ability to
 * [Lidar Sensor][LS]
 * [Servo][SE]
 * 8x AA Batteries
+* Portable charger
 * Wires
 
 *Different breadboard sizes can be used, these two provided our team adequate space.
@@ -113,6 +118,7 @@ Here is where all the magic happens. This section explains how all the different
 5. Go to "Control Pad"
 
 ## Demo Video
+[<img src="https://img.youtube.com/vi/yvFa_N8gIuE/hqdefault.jpg" width="600" height="300"/>](https://www.youtube.com/embed/yvFa_N8gIuE)
 
 ## Conclusion
 In an age where interplanetary travel is possible and improving, this project can serve as a blueprint for designing a more sophisticated robot with additional sensors and functionalities. There were various limitations to this project, including the fact the mbed only supports three serial ports and the cost, space, and time constraints when it comes to creating a car. For these reasons, any further improvements would require a more powerful embedded device.
